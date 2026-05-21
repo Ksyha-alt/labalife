@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block app_content %}
+    <a href="{{ url_for('index') }}" class="btn btn-warning home">На главную</a>
+    <a href="{{ url_for('live', step=step+1) }}" class="btn btn-info refresh">Обновить</a>
+    <div class="counter">{{ step }}</div>
+    <table class="world">
+        {% for row in grid %}
+            <tr>
+                {% for cell in row %}
+                    <td class="cell {% if cell %}living-cell{% else %}dead-cell{% endif %}"></td>
+                {% endfor %}
+            </tr>
+        {% endfor %}
+    </table>
+{% endblock %}

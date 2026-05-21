@@ -1,0 +1,14 @@
+.world {
+    border-collapse: collapse;
+}
+.cell {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #ccc;
+}
+.living-cell {
+    background-color: green;
+}
+.dead-cell {
+    background-color: maroon;
+}
